@@ -69,7 +69,7 @@ DEFAULT_PORT = 8765
 # del orquestador necesitan la URL propia para hablarle al MCP del editor.
 PORT = DEFAULT_PORT
 NAME = "DiagraMinder"
-VERSION = "0.49.0"   # skills al día (Object, orquestador, organigrama) y la base del mock en list_diagrams
+VERSION = "0.49.1"   # la skill de Documents: un .draw puede traer fotos que el modelo no ve
 
 # ===================== rutas / disco =====================
 
