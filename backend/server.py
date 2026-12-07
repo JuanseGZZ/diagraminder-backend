@@ -69,7 +69,7 @@ DEFAULT_PORT = 8765
 # del orquestador necesitan la URL propia para hablarle al MCP del editor.
 PORT = DEFAULT_PORT
 NAME = "DiagraMinder"
-VERSION = "0.49.1"   # la skill de Documents: un .draw puede traer fotos que el modelo no ve
+VERSION = "0.49.2"   # la skill del canvas: las tablas llevan class="rich-table" (sin eso salían sin bordes)
 
 # ===================== rutas / disco =====================
 
