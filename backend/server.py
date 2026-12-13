@@ -69,7 +69,7 @@ DEFAULT_PORT = 8765
 # del orquestador necesitan la URL propia para hablarle al MCP del editor.
 PORT = DEFAULT_PORT
 NAME = "DiagraMinder"
-VERSION = "0.49.2"   # la skill del canvas: las tablas llevan class="rich-table" (sin eso salían sin bordes)
+VERSION = "0.49.3"   # la skill del canvas: fromOrder/toOrder, el orden de las flechas en un lado
 
 # ===================== rutas / disco =====================
 
